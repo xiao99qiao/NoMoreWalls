@@ -15,7 +15,7 @@ proxies:
   name: 12|美国4|@ripaojiedian
   network: tcp
   port: '1270'
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   tls: true
   type: vmess

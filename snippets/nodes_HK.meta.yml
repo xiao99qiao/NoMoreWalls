@@ -8,8 +8,7 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: 11,12|香港1|@ripaojiedian
-  network: tcp
+- name: 11|🇭🇰 香港1|@ripaojiedian
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
   server: f01.fzvip1.com
@@ -28,7 +27,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11,12|香港2|@ripaojiedian
+  name: 11|🇭🇰 香港2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -38,7 +37,28 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: 160f4020-4f32-4f6f-9d69-f45cd0089d49
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12|香港2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.246
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
+- name: 12|香港|@ripaojiedian
+  network: tcp
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
+  port: 36778
+  server: 177.2.20.83
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: trojan

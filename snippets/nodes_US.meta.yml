@@ -7,6 +7,16 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- name: 9|🇺🇸249181 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: vpndanger
+  port: 443
+  server: 45.38.19.76
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 11|🇺🇸 美国1|@ripaojiedian
   network: ws
@@ -171,7 +181,7 @@ proxies:
   name: 12|美国4|@ripaojiedian
   network: tcp
   port: '1270'
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
